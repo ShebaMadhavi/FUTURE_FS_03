@@ -6,7 +6,7 @@ A modern and responsive **restaurant website** built using **HTML, CSS, and Java
 
 ## 🚀 Live Demo
 
-🔗 https://your-netlify-link.netlify.app
+🔗[ https://your-netlify-link.netlify.app](https://symphonious-gecko-d9a048.netlify.app/)
 
 ---
 
